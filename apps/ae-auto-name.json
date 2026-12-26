@@ -2,17 +2,22 @@
   "id": "ae-auto-name",
   "name": "AE 工程与输出命名助手",
   "category": "script",
-  "version": "8.0.1",
+  "version": "8.0.2",
   "published_at": "2026-12-26",
-  "notes": "1. 已编译为 .jsxbin 二进制分发，内置纯 ES3 离线 Ed25519 套件授权（与 Toolbox / ProTimer / 达芬奇共用激活码）\n2. 适配 fenghu_toolbox v2027 双开关分支/成员与 .fenghu_project.json 元数据\n3. 修复 ExtendScript ES3 正则 /= 词法兼容性问题",
+  "notes": "1. 新增零阻塞自动更新检查（启动读本地缓存 + 6 小时后台静默刷新）\n2. 设置面板新增「检查更新」按钮，发现新版可一键跳转统一下载页\n3. 已编译为 .jsxbin 二进制加密分发",
   "install_hint": "复制到 AE 的 Scripts/ScriptUI Panels/ 目录后重启 After Effects（需在首选项开启「允许脚本写入文件和访问网络」）",
-  "download_url": "https://github.com/cl000100/fenghu-updates/releases/download/ae-auto-name-v8.0.1/000-Fenghu_AutoAeName8.0.0.jsxbin",
+  "download_url": "https://github.com/cl000100/fenghu-updates/releases/download/ae-auto-name-v8.0.2/000-Fenghu_AutoAeName8.0.0.jsxbin",
   "download_url_mac": "",
   "download_url_win": "",
-  "sha256": "261707c061470a9ec359aa7bd7428fe994ea534f1ebfb868334a512f465529be",
+  "sha256": "0ea9b2e927a28927dc466d34677fc1ebcdecce9a1d1e335c125e1fa323b69dce",
   "sha256_mac": "",
   "sha256_win": "",
   "history": [
+    {
+      "version": "8.0.2",
+      "published_at": "2026-12-26",
+      "notes": "1. 新增零阻塞自动更新检查（启动读本地缓存 + 6 小时后台静默刷新）\n2. 设置面板新增「检查更新」按钮，发现新版可一键跳转统一下载页\n3. 已编译为 .jsxbin 二进制加密分发"
+    },
     {
       "version": "8.0.1",
       "published_at": "2026-12-26",

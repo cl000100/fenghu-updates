@@ -1,8 +1,15 @@
 {
+  "id": "pro-timer",
+  "name": "ProTimer",
+  "category": "app",
   "version": "3.1.24",
   "published_at": "2026-12-26",
   "notes": "ProTimer 当前版本。",
+  "install_hint": "",
   "download_url": "",
   "download_url_mac": "",
-  "download_url_win": ""
+  "download_url_win": "",
+  "sha256": "",
+  "sha256_mac": "",
+  "sha256_win": ""
 }

@@ -3,19 +3,19 @@
   "name": "ProTimer",
   "category": "app",
   "version": "3.1.28",
-  "published_at": "2026-12-27",
+  "published_at": "2026-12-26",
   "notes": "1. 修复 AE 2026 等单工程创意软件点开「新建合成」弹窗或浮动插件面板（如 fenghu工程助手）时误判无标题/产生计时碎片的问题\n2. 升级 macOS/Windows 窗口感知策略，优先精准识别主工程窗口，不被浮窗与子对话框抢占焦点\n3. 新增创意宿主同进程黏性保活机制（切新项目/新建空白工程/切其他软件仍正常切换），并支持发版自动清理旧版安装包",
   "install_hint": "",
   "download_url": "",
   "download_url_mac": "https://github.com/cl000100/fenghu-updates/releases/download/pro-timer-v3.1.28/pro-timer-v3.1.28-macOS.zip",
-  "download_url_win": "",
+  "download_url_win": "https://github.com/cl000100/fenghu-updates/releases/download/pro-timer-v3.1.28/ProTimer-v3.1.28-Windows.zip",
   "sha256": "",
   "sha256_mac": "29467b321d4adf718a4fa7701de0550788e85b91bb8c6bd5e83c5f1ef24fb73e",
-  "sha256_win": "",
+  "sha256_win": "8270b0c918eeafc2fbcde918e3e049de2c1605219a9a4603b3c091c13f88834b",
   "history": [
     {
       "version": "3.1.28",
-      "published_at": "2026-12-27",
+      "published_at": "2026-12-26",
       "notes": "1. 修复 AE 2026 等单工程创意软件点开「新建合成」弹窗或浮动插件面板（如 fenghu工程助手）时误判无标题/产生计时碎片的问题\n2. 升级 macOS/Windows 窗口感知策略，优先精准识别主工程窗口，不被浮窗与子对话框抢占焦点\n3. 新增创意宿主同进程黏性保活机制（切新项目/新建空白工程/切其他软件仍正常切换），并支持发版自动清理旧版安装包"
     },
     {

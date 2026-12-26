@@ -8,8 +8,8 @@
   "install_hint": "",
   "download_url": "",
   "download_url_mac": "https://github.com/cl000100/fenghu-updates/releases/download/pro-timer-v3.1.26/pro-timer-v3.1.26-macOS.zip",
-  "download_url_win": "",
+  "download_url_win": "https://github.com/cl000100/fenghu-updates/releases/download/pro-timer-v3.1.26/ProTimer-v3.1.26-Windows.zip",
   "sha256": "",
   "sha256_mac": "2ae57455569fa377587f313f81fe4427f8e98db6f68d3529ed24fc17403c1103",
-  "sha256_win": ""
+  "sha256_win": "4695a9671eb2990b63bc9e6620286ea0bef8264a7710d6139576765a6c4548e1"
 }

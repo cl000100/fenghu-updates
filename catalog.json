@@ -1,7 +1,7 @@
 {
   "title": "FENGHU 工具与脚本中心",
   "subtitle": "影视后期全流程桌面工具与自动化脚本统一下载站",
-  "updated_at": "2026-12-26",
+  "updated_at": "2026-12-27",
   "items": [
     {
       "id": "fenghu-toolbox",
@@ -15,7 +15,7 @@
     {
       "id": "pro-timer",
       "name": "ProTimer",
-      "subtitle": "智能工作时间追踪与飞书交付统计",
+      "subtitle": "全自动跨平台影视后期项目计时与飞书交付同步工具",
       "category": "app",
       "host": "macOS / Windows",
       "manifest": "apps/pro-timer.json",

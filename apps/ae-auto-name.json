@@ -1,0 +1,22 @@
+{
+  "id": "ae-auto-name",
+  "name": "AE 工程与输出命名助手",
+  "category": "script",
+  "version": "8.0.1",
+  "published_at": "2026-12-26",
+  "notes": "1. 新增纯 ES3 离线 Ed25519 套件授权校验（与 Toolbox / ProTimer / 达芬奇共用激活码）\n2. 适配 fenghu_toolbox v2027 双开关分支/成员与 .fenghu_project.json 元数据",
+  "install_hint": "复制到 AE 的 Scripts/ScriptUI Panels/ 目录后重启 After Effects（需在首选项开启「允许脚本写入文件和访问网络」）",
+  "download_url": "https://github.com/cl000100/fenghu-updates/releases/download/ae-auto-name-v8.0.1/000-Fenghu_AutoAeName8.0.0.jsx",
+  "download_url_mac": "",
+  "download_url_win": "",
+  "sha256": "5941b1c1e1856a48b00b913ea5dbea5c82abab497d3b166c415f499607150248",
+  "sha256_mac": "",
+  "sha256_win": "",
+  "history": [
+    {
+      "version": "8.0.1",
+      "published_at": "2026-12-26",
+      "notes": "1. 新增纯 ES3 离线 Ed25519 套件授权校验（与 Toolbox / ProTimer / 达芬奇共用激活码）\n2. 适配 fenghu_toolbox v2027 双开关分支/成员与 .fenghu_project.json 元数据"
+    }
+  ]
+}

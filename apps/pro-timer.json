@@ -3,19 +3,19 @@
   "name": "ProTimer",
   "category": "app",
   "version": "3.1.29",
-  "published_at": "2026-12-27",
+  "published_at": "2026-12-26",
   "notes": "1. 飞书推送页全面重构：新增本地同步账本，实时标记「待推 / 有更新 / 已同步 / 已忽略」，已同步与已忽略项默认跳过不重推\n2. 新增「近 7 天漏推检测」顶部提醒横幅与一键补推、快捷日期胶囊（◀ 今天 ▶ / 昨天 / 本周 / 近7天 / 上周）改期自动刷新\n3. 新增多选「忽略不推 / 取消忽略」与「已忽略」专属筛选标签、顶部 4 张汇总 KPI 卡、从飞书校准与一键直达飞书表格\n4. 耗时展示升级为 8h=1人天 口径（<1h 显示分钟、1~8h 显示小时、≥8h 显示人天+小时），并精简 WIP 摘要路径显示",
   "install_hint": "",
   "download_url": "",
   "download_url_mac": "https://github.com/cl000100/fenghu-updates/releases/download/pro-timer-v3.1.29/pro-timer-v3.1.29-macOS.zip",
-  "download_url_win": "",
+  "download_url_win": "https://github.com/cl000100/fenghu-updates/releases/download/pro-timer-v3.1.29/ProTimer-v3.1.29-Windows.zip",
   "sha256": "",
   "sha256_mac": "643b0aa2607e53bb0a5acc2c7b460674e50e3b6db573eb6ee51e2a9a2ec5e60c",
-  "sha256_win": "",
+  "sha256_win": "3e645310f962132abfe7cb184f219d5303021e321d40f62ed3dad1d3c7e2aa51",
   "history": [
     {
       "version": "3.1.29",
-      "published_at": "2026-12-27",
+      "published_at": "2026-12-26",
       "notes": "1. 飞书推送页全面重构：新增本地同步账本，实时标记「待推 / 有更新 / 已同步 / 已忽略」，已同步与已忽略项默认跳过不重推\n2. 新增「近 7 天漏推检测」顶部提醒横幅与一键补推、快捷日期胶囊（◀ 今天 ▶ / 昨天 / 本周 / 近7天 / 上周）改期自动刷新\n3. 新增多选「忽略不推 / 取消忽略」与「已忽略」专属筛选标签、顶部 4 张汇总 KPI 卡、从飞书校准与一键直达飞书表格\n4. 耗时展示升级为 8h=1人天 口径（<1h 显示分钟、1~8h 显示小时、≥8h 显示人天+小时），并精简 WIP 摘要路径显示"
     },
     {

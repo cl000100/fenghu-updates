@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FENGHU 工具与脚本中心</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f6f8fb;
+      --surface: #ffffff;
+      --surface-2: #f1f5f9;
+      --text: #0f172a;
+      --muted: #64748b;
+      --border: #e2e8f0;
+      --accent: #2563eb;
+      --accent-soft: rgba(37, 99, 235, 0.10);
+      --ok: #0284c7;
+      --ok-soft: rgba(2, 132, 199, 0.10);
+      --shadow: 0 4px 20px rgba(15, 23, 42, 0.05);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1218;
+        --surface: #171b24;
+        --surface-2: #1f2532;
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+        --border: #2a3242;
+        --accent: #3b82f6;
+        --accent-soft: rgba(59, 130, 246, 0.16);
+        --ok: #38bdf8;
+        --ok-soft: rgba(56, 189, 248, 0.14);
+        --shadow: 0 6px 24px rgba(0, 0, 0, 0.32);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei UI", "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+    }
+    .wrap {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 40px 20px 64px;
+    }
+    header {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-bottom: 28px;
+    }
+    .brand-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    h1 {
+      margin: 0;
+      font-size: 28px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+    .subtitle {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    .tabs {
+      display: inline-flex;
+      gap: 6px;
+      padding: 4px;
+      border-radius: 10px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+    }
+    .tab {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 6px 14px;
+      border-radius: 7px;
+      cursor: pointer;
+    }
+    .tab.active {
+      background: var(--accent);
+      color: #fff;
+    }
+    .section-title {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin: 26px 0 12px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(420px, 1fr));
+      gap: 16px;
+    }
+    @media (max-width: 520px) {
+      .grid { grid-template-columns: 1fr; }
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .card-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+    }
+    .card-title {
+      margin: 0;
+      font-size: 18px;
+      font-weight: 700;
+    }
+    .card-sub {
+      margin: 2px 0 0;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      justify-content: flex-end;
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      padding: 3px 9px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+    .badge-ver {
+      background: var(--ok-soft);
+      color: var(--ok);
+    }
+    .badge-host {
+      background: var(--surface-2);
+      color: var(--muted);
+    }
+    .meta {
+      font-size: 12px;
+      color: var(--muted);
+    }
+    .notes {
+      background: var(--surface-2);
+      border-radius: 9px;
+      padding: 10px 12px;
+      font-size: 13px;
+      white-space: pre-wrap;
+      min-height: 44px;
+    }
+    .hint {
+      border-left: 3px solid var(--accent);
+      background: var(--accent-soft);
+      border-radius: 0 8px 8px 0;
+      padding: 8px 12px;
+      font-size: 12px;
+      white-space: pre-wrap;
+    }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: auto;
+      padding-top: 4px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 8px 14px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text);
+      transition: transform 0.08s ease, opacity 0.15s ease;
+    }
+    .btn:hover:not(.disabled) {
+      transform: translateY(-1px);
+    }
+    .btn-primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+    .btn.disabled {
+      opacity: 0.55;
+      pointer-events: none;
+    }
+    .empty, .error {
+      background: var(--surface);
+      border: 1px dashed var(--border);
+      border-radius: 12px;
+      padding: 20px;
+      color: var(--muted);
+      font-size: 13px;
+      text-align: center;
+    }
+    footer {
+      margin-top: 40px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand-row">
+        <div>
+          <h1 id="page-title">FENGHU 工具与脚本中心</h1>
+          <p class="subtitle" id="page-subtitle">正在读取最新版本清单…</p>
+        </div>
+        <div class="tabs" role="tablist">
+          <button class="tab active" data-filter="all">全部</button>
+          <button class="tab" data-filter="app">桌面工具</button>
+          <button class="tab" data-filter="script">后期脚本 / 插件</button>
+        </div>
+      </div>
+    </header>
+
+    <main id="content">
+      <div class="empty">加载中…</div>
+    </main>
+
+    <footer>
+      <div>桌面软件采用离线一机一码授权（Toolbox 与 ProTimer 共用同一激活码），首次打开请将本机机器码发给管理员获取激活码。</div>
+      <div>升级新版只需下载覆盖或点击软件内的「立即下载并更新」，本地授权与配置不会丢失。</div>
+    </footer>
+  </div>
+
+  <script>
+    const state = { filter: 'all', items: [] };
+
+    function esc(s) {
+      return String(s || '').replace(/[&<>"']/g, c => ({
+        '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+      }[c]));
+    }
+
+    function renderCard(entry) {
+      const m = entry.manifestData || {};
+      const ver = m.version ? `v${esc(m.version)}` : '未发布';
+      const pub = m.published_at ? `更新日期：${esc(String(m.published_at).slice(0, 10))}` : '';
+      const notes = m.notes ? esc(m.notes) : '暂无更新说明';
+      const hint = m.install_hint ? `<div class="hint"><strong>安装说明：</strong>${esc(m.install_hint)}</div>` : '';
+      const btns = [];
+      if (m.download_url_mac) {
+        btns.push(`<a class="btn btn-primary" href="${esc(m.download_url_mac)}" target="_blank" rel="noopener">下载 macOS 版</a>`);
+      }
+      if (m.download_url_win) {
+        btns.push(`<a class="btn btn-primary" href="${esc(m.download_url_win)}" target="_blank" rel="noopener">下载 Windows 版</a>`);
+      }
+      if (m.download_url && (!m.download_url_mac && !m.download_url_win || entry.category === 'script')) {
+        btns.push(`<a class="btn btn-primary" href="${esc(m.download_url)}" target="_blank" rel="noopener">下载文件</a>`);
+      }
+      if (!btns.length) {
+        btns.push(`<span class="btn disabled">待上传安装包</span>`);
+      }
+      return `
+        <article class="card">
+          <div class="card-head">
+            <div>
+              <h2 class="card-title">${esc(entry.name || m.name || entry.id)}</h2>
+              <p class="card-sub">${esc(entry.subtitle || '')}</p>
+            </div>
+            <div class="badges">
+              <span class="badge badge-ver">${ver}</span>
+              ${entry.host ? `<span class="badge badge-host">${esc(entry.host)}</span>` : ''}
+            </div>
+          </div>
+          ${pub ? `<div class="meta">${pub}</div>` : ''}
+          <div class="notes">${notes}</div>
+          ${hint}
+          <div class="actions">${btns.join('')}</div>
+        </article>
+      `;
+    }
+
+    function render() {
+      const root = document.getElementById('content');
+      const filtered = state.items.filter(it => state.filter === 'all' || it.category === state.filter);
+      if (!filtered.length) {
+        root.innerHTML = `<div class="empty">当前分类暂无条目。</div>`;
+        return;
+      }
+      const apps = filtered.filter(it => it.category !== 'script');
+      const scripts = filtered.filter(it => it.category === 'script');
+      let html = '';
+      if (apps.length) {
+        html += `<div class="section-title">桌面工具</div><div class="grid">${apps.map(renderCard).join('')}</div>`;
+      }
+      if (scripts.length) {
+        html += `<div class="section-title">后期脚本 / 插件</div><div class="grid">${scripts.map(renderCard).join('')}</div>`;
+      }
+      root.innerHTML = html;
+    }
+
+    async function load() {
+      const bust = Math.floor(Date.now() / 60000);
+      try {
+        const res = await fetch(`./catalog.json?t=${bust}`);
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const catalog = await res.json();
+        document.getElementById('page-title').textContent = catalog.title || 'FENGHU 工具与脚本中心';
+        document.getElementById('page-subtitle').textContent = catalog.subtitle || '';
+        const list = (catalog.items || []).slice().sort((a, b) => (a.order ?? 999) - (b.order ?? 999));
+        const loaded = await Promise.all(list.map(async item => {
+          try {
+            const mr = await fetch(`./${item.manifest}?t=${bust}`);
+            if (!mr.ok) throw new Error(`HTTP ${mr.status}`);
+            return { ...item, manifestData: await mr.json() };
+          } catch (e) {
+            return { ...item, manifestData: { notes: '清单读取失败，请稍后刷新重试。' } };
+          }
+        }));
+        state.items = loaded;
+        render();
+      } catch (e) {
+        document.getElementById('content').innerHTML = `<div class="error">无法加载清单：${esc(e.message)}</div>`;
+      }
+    }
+
+    document.querySelectorAll('.tab').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.tab').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        state.filter = btn.dataset.filter;
+        render();
+      });
+    });
+
+    load();
+  </script>
+</body>
+</html>

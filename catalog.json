@@ -20,6 +20,15 @@
       "host": "macOS / Windows",
       "manifest": "apps/pro-timer.json",
       "order": 20
+    },
+    {
+      "id": "ae-auto-name",
+      "name": "AE 工程与输出命名助手",
+      "subtitle": "自动对齐项目元数据与渲染命名，内置套件一机一码授权",
+      "category": "script",
+      "host": "After Effects",
+      "manifest": "apps/ae-auto-name.json",
+      "order": 30
     }
   ]
 }

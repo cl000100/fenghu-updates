@@ -2,17 +2,22 @@
   "id": "resolve-helper",
   "name": "达芬奇工程与输出路由助手",
   "category": "script",
-  "version": "1.8.9",
+  "version": "1.8.10",
   "published_at": "2026-12-26",
-  "notes": "1. 新增离线 Ed25519 套件授权校验与 Fusion UIManager 激活窗口（与 Toolbox / ProTimer / AE 共用激活码）\n2. 适配 fenghu_toolbox v2027 与 deliveries.jsonl 交付记录",
+  "notes": "1. 新增启动后台异步线程检查更新（零卡顿，主线程弹出 Fusion UIManager 提醒）\n2. 设置面板新增「检查更新」按钮与版本状态提示，支持一键打开下载页或忽略该版本",
   "install_hint": "复制到 DaVinci Resolve 的 Fusion/Scripts/Utility/ 目录，在菜单「工作区 → 脚本 → Utility」打开",
-  "download_url": "https://github.com/cl000100/fenghu-updates/releases/download/resolve-helper-v1.8.9/Fenghu_ResolveHelper.py",
+  "download_url": "https://github.com/cl000100/fenghu-updates/releases/download/resolve-helper-v1.8.10/Fenghu_ResolveHelper.py",
   "download_url_mac": "",
   "download_url_win": "",
-  "sha256": "1174db6f0a49df712cfe0e8769d9a090c2a1a02a0402c554d01ef275dd737f16",
+  "sha256": "dd1d1b5c2e5a747e90bdb61061b87ce4462da792c99f32221a8221d55725141c",
   "sha256_mac": "",
   "sha256_win": "",
   "history": [
+    {
+      "version": "1.8.10",
+      "published_at": "2026-12-26",
+      "notes": "1. 新增启动后台异步线程检查更新（零卡顿，主线程弹出 Fusion UIManager 提醒）\n2. 设置面板新增「检查更新」按钮与版本状态提示，支持一键打开下载页或忽略该版本"
+    },
     {
       "version": "1.8.9",
       "published_at": "2026-12-26",

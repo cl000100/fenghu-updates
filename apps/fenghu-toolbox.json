@@ -11,5 +11,12 @@
   "download_url_win": "https://github.com/cl000100/fenghu-updates/releases/download/fenghu-toolbox-v18.22.0/FENGHU_Toolbox-v18.22.0-Windows.zip",
   "sha256": "",
   "sha256_mac": "fe87359b5d79351f1293792553c9d3ddc608b30889459a93f88d5ddbb62e9caa",
-  "sha256_win": ""
+  "sha256_win": "208a6050a1f97f46cc042dfc6181c6e232651b9526749ecd502012743ce97650",
+  "history": [
+    {
+      "version": "18.22.0",
+      "published_at": "2026-12-26",
+      "notes": "1. 新增 FENGHU 套件共用离线一机一码授权（与 ProTimer 共用激活码）\n2. 新增自动检测更新与应用内一键更新\n3. 新增 4A/非4A 客户自动打标、creator/members 登记与成员默认不勾选"
+    }
+  ]
 }

@@ -11,5 +11,12 @@
   "download_url_win": "https://github.com/cl000100/fenghu-updates/releases/download/pro-timer-v3.1.26/ProTimer-v3.1.26-Windows.zip",
   "sha256": "",
   "sha256_mac": "2ae57455569fa377587f313f81fe4427f8e98db6f68d3529ed24fc17403c1103",
-  "sha256_win": "e1ac2298326f374a7d78e015e316ce8a0448fdf3008edf4f76a9bc9a6dabbea9"
+  "sha256_win": "e1ac2298326f374a7d78e015e316ce8a0448fdf3008edf4f76a9bc9a6dabbea9",
+  "history": [
+    {
+      "version": "3.1.26",
+      "published_at": "2026-12-26",
+      "notes": "1. 新增 FENGHU 套件共用离线一机一码授权（与 Toolbox 共用激活码）\n2. 新增后台自动检测更新与应用内一键更新\n3. 优化 NAS 共享项目按成员过滤与飞书交付同步"
+    }
+  ]
 }

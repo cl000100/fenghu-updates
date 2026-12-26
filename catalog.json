@@ -29,6 +29,15 @@
       "host": "After Effects",
       "manifest": "apps/ae-auto-name.json",
       "order": 30
+    },
+    {
+      "id": "resolve-helper",
+      "name": "达芬奇工程与输出路由助手",
+      "subtitle": "全场景智能双引擎渲染、分层交付与媒体池定位，内置套件一机一码授权",
+      "category": "script",
+      "host": "DaVinci Resolve",
+      "manifest": "apps/resolve-helper.json",
+      "order": 40
     }
   ]
 }

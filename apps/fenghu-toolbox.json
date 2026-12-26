@@ -1,8 +1,15 @@
 {
+  "id": "fenghu-toolbox",
+  "name": "FENGHU Toolbox",
+  "category": "app",
   "version": "18.21.0",
   "published_at": "2026-12-26",
   "notes": "FENGHU 影视后期多项目全流程平台当前版本。",
+  "install_hint": "",
   "download_url": "",
   "download_url_mac": "",
-  "download_url_win": ""
+  "download_url_win": "",
+  "sha256": "",
+  "sha256_mac": "",
+  "sha256_win": ""
 }

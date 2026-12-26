@@ -2,17 +2,22 @@
   "id": "pro-timer",
   "name": "ProTimer",
   "category": "app",
-  "version": "3.1.26",
+  "version": "3.1.27",
   "published_at": "2026-12-26",
-  "notes": "1. 新增 FENGHU 套件共用离线一机一码授权（与 Toolbox 共用激活码）\n2. 新增后台自动检测更新与应用内一键更新\n3. 优化 NAS 共享项目按成员过滤与飞书交付同步",
+  "notes": "1. 飞书推送升级为弹性 2~4 层（项目 → 分支/媒介 → OP/子项 → 交付版本），并自动继承飞书侧客户/业务分类/组别\n2. 推送弹窗彻底瘦身：不再写入/覆盖制作类型与报价工时，专注客观工时与输出摘要\n3. 推送改用后台 QThread 线程执行，界面零卡顿；新增字段级脏检查，无变化记录自动跳过\n4. 学习记录改用双向关联挂接每日进度表；纯软件耗时写入隐藏「软件分布」列，笔记/产出留白且绝不覆盖飞书手写笔记\n5. 默认隐藏 0h 工作项与 <5m 碎片学习（取消勾选可随时找回），并优化 Blender/C4D 等 3D 制作类型推断",
   "install_hint": "",
   "download_url": "",
-  "download_url_mac": "https://github.com/cl000100/fenghu-updates/releases/download/pro-timer-v3.1.26/pro-timer-v3.1.26-macOS.zip",
-  "download_url_win": "https://github.com/cl000100/fenghu-updates/releases/download/pro-timer-v3.1.26/ProTimer-v3.1.26-Windows.zip",
+  "download_url_mac": "https://github.com/cl000100/fenghu-updates/releases/download/pro-timer-v3.1.27/pro-timer-v3.1.27-macOS.zip",
+  "download_url_win": "",
   "sha256": "",
-  "sha256_mac": "2ae57455569fa377587f313f81fe4427f8e98db6f68d3529ed24fc17403c1103",
-  "sha256_win": "e1ac2298326f374a7d78e015e316ce8a0448fdf3008edf4f76a9bc9a6dabbea9",
+  "sha256_mac": "c334e5d407efc813057f8593fe13fafb28891cdce157615fc1ccda2eb29e9a67",
+  "sha256_win": "",
   "history": [
+    {
+      "version": "3.1.27",
+      "published_at": "2026-12-26",
+      "notes": "1. 飞书推送升级为弹性 2~4 层（项目 → 分支/媒介 → OP/子项 → 交付版本），并自动继承飞书侧客户/业务分类/组别\n2. 推送弹窗彻底瘦身：不再写入/覆盖制作类型与报价工时，专注客观工时与输出摘要\n3. 推送改用后台 QThread 线程执行，界面零卡顿；新增字段级脏检查，无变化记录自动跳过\n4. 学习记录改用双向关联挂接每日进度表；纯软件耗时写入隐藏「软件分布」列，笔记/产出留白且绝不覆盖飞书手写笔记\n5. 默认隐藏 0h 工作项与 <5m 碎片学习（取消勾选可随时找回），并优化 Blender/C4D 等 3D 制作类型推断"
+    },
     {
       "version": "3.1.26",
       "published_at": "2026-12-26",

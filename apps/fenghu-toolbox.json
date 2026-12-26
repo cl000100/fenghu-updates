@@ -2,14 +2,14 @@
   "id": "fenghu-toolbox",
   "name": "FENGHU Toolbox",
   "category": "app",
-  "version": "18.21.0",
+  "version": "18.22.0",
   "published_at": "2026-12-26",
-  "notes": "FENGHU 影视后期多项目全流程平台当前版本。",
+  "notes": "1. 新增 FENGHU 套件共用离线一机一码授权（与 ProTimer 共用激活码）\n2. 新增自动检测更新与应用内一键更新\n3. 新增 4A/非4A 客户自动打标、creator/members 登记与成员默认不勾选",
   "install_hint": "",
   "download_url": "",
   "download_url_mac": "",
-  "download_url_win": "",
+  "download_url_win": "https://github.com/cl000100/fenghu-updates/releases/download/fenghu-toolbox-v18.22.0/FENGHU_Toolbox-v18.22.0-Windows.zip",
   "sha256": "",
   "sha256_mac": "",
-  "sha256_win": ""
+  "sha256_win": "208a6050a1f97f46cc042dfc6181c6e232651b9526749ecd502012743ce97650"
 }

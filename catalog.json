@@ -24,7 +24,7 @@
     {
       "id": "ae-auto-name",
       "name": "AE 工程与输出命名助手",
-      "subtitle": "自动对齐项目元数据与渲染命名，内置套件一机一码授权",
+      "subtitle": "自动规范工程命名、分支输出、交付记账与一键检查更新",
       "category": "script",
       "host": "After Effects",
       "manifest": "apps/ae-auto-name.json",

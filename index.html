@@ -71,6 +71,12 @@
       color: var(--muted);
       font-size: 14px;
     }
+    .actions-top {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
     .tabs {
       display: inline-flex;
       gap: 6px;
@@ -322,10 +328,13 @@
           <h1 id="page-title">FENGHU 工具与脚本中心</h1>
           <p class="subtitle" id="page-subtitle">正在读取最新版本清单…</p>
         </div>
-        <div class="tabs" role="tablist">
-          <button class="tab active" data-filter="all">全部</button>
-          <button class="tab" data-filter="app">桌面工具</button>
-          <button class="tab" data-filter="script">后期脚本 / 插件</button>
+        <div class="actions-top">
+          <div class="tabs" role="tablist">
+            <button class="tab active" data-filter="all">全部</button>
+            <button class="tab" data-filter="app">桌面工具</button>
+            <button class="tab" data-filter="script">后期脚本 / 插件</button>
+          </div>
+          <a class="btn" href="./guide.html">使用说明</a>
         </div>
       </div>
     </header>
@@ -385,6 +394,14 @@
       if (!btns.length) {
         btns.push(`<span class="btn disabled">待上传安装包</span>`);
       }
+      const guideAnchors = {
+        'fenghu-toolbox': 'toolbox',
+        'pro-timer': 'protimer',
+        'ae-auto-name': 'ae',
+        'resolve-helper': 'resolve',
+      };
+      const anchor = guideAnchors[entry.id];
+      btns.push(`<a class="btn" href="./guide.html${anchor ? '#' + anchor : ''}">使用说明</a>`);
       return `
         <article class="card">
           <div class="card-head">

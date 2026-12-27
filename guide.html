@@ -1,0 +1,537 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FENGHU 团队工具使用说明</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f6f8fb;
+      --surface: #ffffff;
+      --surface-2: #f1f5f9;
+      --text: #0f172a;
+      --muted: #64748b;
+      --border: #e2e8f0;
+      --accent: #2563eb;
+      --accent-soft: rgba(37, 99, 235, 0.10);
+      --ok: #0284c7;
+      --ok-soft: rgba(2, 132, 199, 0.10);
+      --warn: #d97706;
+      --warn-soft: rgba(217, 119, 6, 0.12);
+      --shadow: 0 4px 20px rgba(15, 23, 42, 0.05);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1218;
+        --surface: #171b24;
+        --surface-2: #1f2532;
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+        --border: #2a3242;
+        --accent: #3b82f6;
+        --accent-soft: rgba(59, 130, 246, 0.16);
+        --ok: #38bdf8;
+        --ok-soft: rgba(56, 189, 248, 0.14);
+        --warn: #fbbf24;
+        --warn-soft: rgba(251, 191, 36, 0.14);
+        --shadow: 0 6px 24px rgba(0, 0, 0, 0.32);
+      }
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei UI", "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .wrap {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 36px 20px 72px;
+    }
+    header {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      margin-bottom: 24px;
+    }
+    .brand-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    h1 {
+      margin: 0;
+      font-size: 26px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+    .subtitle {
+      margin: 4px 0 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 8px 14px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      transition: transform 0.08s ease, border-color 0.15s ease;
+    }
+    .btn:hover {
+      transform: translateY(-1px);
+      border-color: var(--accent);
+    }
+    .btn-primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+    .toc {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow);
+      position: sticky;
+      top: 12px;
+      z-index: 10;
+    }
+    .toc a {
+      text-decoration: none;
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 5px 11px;
+      border-radius: 7px;
+      background: var(--surface-2);
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+    .toc a:hover {
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+    section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 22px 24px;
+      box-shadow: var(--shadow);
+      margin-top: 20px;
+      scroll-margin-top: 76px;
+    }
+    .sec-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 14px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border);
+    }
+    h2 {
+      margin: 0;
+      font-size: 19px;
+      font-weight: 700;
+    }
+    h3 {
+      margin: 16px 0 8px;
+      font-size: 15px;
+      font-weight: 700;
+    }
+    p {
+      margin: 8px 0;
+      font-size: 14px;
+    }
+    ul, ol {
+      margin: 8px 0;
+      padding-left: 20px;
+      font-size: 14px;
+    }
+    li {
+      margin: 6px 0;
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      padding: 3px 9px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      background: var(--ok-soft);
+      color: var(--ok);
+    }
+    .badge-app {
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+    .flow {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+      margin-top: 12px;
+    }
+    @media (max-width: 720px) {
+      .flow { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 460px) {
+      .flow { grid-template-columns: 1fr; }
+    }
+    .step-card {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 11px;
+      padding: 14px;
+      position: relative;
+    }
+    .step-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 24px;
+      height: 24px;
+      border-radius: 999px;
+      background: var(--accent);
+      color: #fff;
+      font-size: 12px;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+    .step-title {
+      font-size: 14px;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+    .step-desc {
+      font-size: 12px;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+    .callout {
+      border-left: 3px solid var(--accent);
+      background: var(--accent-soft);
+      border-radius: 0 9px 9px 0;
+      padding: 10px 14px;
+      font-size: 13px;
+      margin: 12px 0;
+    }
+    .callout-warn {
+      border-left-color: var(--warn);
+      background: var(--warn-soft);
+    }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 12.5px;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 5px;
+      padding: 1px 5px;
+      word-break: break-all;
+    }
+    .path-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin-top: 10px;
+    }
+    @media (max-width: 640px) {
+      .path-grid { grid-template-columns: 1fr; }
+    }
+    .path-box {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 14px;
+      font-size: 13px;
+    }
+    .path-box strong {
+      display: block;
+      margin-bottom: 4px;
+      font-size: 13px;
+    }
+    details.faq {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: var(--surface-2);
+      margin: 10px 0;
+      overflow: hidden;
+    }
+    details.faq summary {
+      cursor: pointer;
+      list-style: none;
+      padding: 12px 14px;
+      font-size: 14px;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      user-select: none;
+    }
+    details.faq summary::-webkit-details-marker { display: none; }
+    details.faq summary::after {
+      content: "展开 ▾";
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--muted);
+      white-space: nowrap;
+    }
+    details.faq[open] summary::after { content: "收起 ▴"; }
+    details.faq[open] summary {
+      border-bottom: 1px solid var(--border);
+    }
+    .faq-body {
+      padding: 12px 14px;
+      font-size: 13px;
+      color: var(--muted);
+      background: var(--surface);
+    }
+    footer {
+      margin-top: 32px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 12px;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand-row">
+        <div>
+          <h1>FENGHU 团队工具使用说明</h1>
+          <p class="subtitle">涵盖 Toolbox、ProTimer、AE 工程助手与达芬奇交付助手的安装、激活与日常协作流程</p>
+        </div>
+        <a class="btn btn-primary" href="./index.html">← 返回下载中心</a>
+      </div>
+      <nav class="toc" aria-label="快捷导航">
+        <a href="#overview">全链路总览</a>
+        <a href="#setup">首次激活</a>
+        <a href="#toolbox">FENGHU Toolbox</a>
+        <a href="#protimer">ProTimer</a>
+        <a href="#ae">AE 工程助手</a>
+        <a href="#resolve">达芬奇助手</a>
+        <a href="#faq">常见问题</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="overview">
+        <div class="sec-head">
+          <h2>3 分钟协作全链路</h2>
+          <span class="badge">推荐日常顺序</span>
+        </div>
+        <p>4 个工具通过项目元数据 <code>.fenghu_project.json</code> 和本机交付日志 <code>~/.fenghu/deliveries.jsonl</code> 自动衔接，平时只需要按下面 4 步走：</p>
+        <div class="flow">
+          <div class="step-card">
+            <div class="step-num">1</div>
+            <div class="step-title">Toolbox 建项目</div>
+            <div class="step-desc">生成规范目录与 <code>.fenghu_project.json</code>，自动带出客户与成员缩写。</div>
+          </div>
+          <div class="step-card">
+            <div class="step-num">2</div>
+            <div class="step-title">ProTimer 无感计时</div>
+            <div class="step-desc">后台自动识别窗口与工程路径，归类到工作 / 学习 / 杂项池。</div>
+          </div>
+          <div class="step-card">
+            <div class="step-num">3</div>
+            <div class="step-title">AE / 达芬奇导出</div>
+            <div class="step-desc">按 <code>op / V</code> 规范出图，工具自动把交付事件记入本机日志。</div>
+          </div>
+          <div class="step-card">
+            <div class="step-num">4</div>
+            <div class="step-title">一键推飞书</div>
+            <div class="step-desc">下班前点「推飞书」，在 3 级父子树预览确认工时后同步至总表。</div>
+          </div>
+        </div>
+      </section>
+
+      <section id="setup">
+        <div class="sec-head">
+          <h2>首次安装与一机一码激活（Mac / Win）</h2>
+          <span class="badge">一次激活全套通用</span>
+        </div>
+        <ol>
+          <li>在 <a href="./index.html" style="color: var(--accent);">下载中心</a> 下载对应系统的安装包或脚本文件。</li>
+          <li>任意打开一个工具，首次会弹出激活窗口并显示本机机器码（格式 <code>FH-XXXX-XXXX-XXXX-XXXX</code>）。</li>
+          <li>将机器码发给管理员，获取 <code>FH1.</code> 开头的全家桶激活码并粘贴激活。</li>
+          <li>激活信息统一保存在 <code>~/.fenghu/license.key</code>（Windows 为 <code>C:\Users\&lt;用户名&gt;\.fenghu\license.key</code>），后续升级新版或安装套件内其他工具会自动共用。</li>
+        </ol>
+        <div class="path-grid">
+          <div class="path-box">
+            <strong>macOS 首次打开提示</strong>
+            若提示「无法验证开发者」，请先到「系统设置 → 隐私与安全性」点「仍要打开」；使用 ProTimer 时按提示开启「辅助功能 / 屏幕录制」权限即可正常读取窗口标题。
+          </div>
+          <div class="path-box">
+            <strong>Windows 杀软 / 防火墙提示</strong>
+            桌面端为内部打包程序，若火绒 / 360 / Defender 拦截联网或拦截启动，请将 <code>ProTimer.exe</code> 与 <code>FENGHU_Toolbox.exe</code> 加入信任 / 放行白名单。
+          </div>
+        </div>
+      </section>
+
+      <section id="toolbox">
+        <div class="sec-head">
+          <h2>FENGHU Toolbox（项目建档与目录管理）</h2>
+          <span class="badge badge-app">桌面工具 · Mac / Win</span>
+        </div>
+        <h3>首次配置</h3>
+        <ul>
+          <li>配置好本地工作盘或 NAS 根目录路径。</li>
+          <li>在设置中保存自己的<strong>成员缩写</strong>（如 <code>cl / zj / cx</code>），新建项目时会自动写入元数据。</li>
+        </ul>
+        <h3>日常使用</h3>
+        <ul>
+          <li><strong>新建规范项目</strong>：选择客户与项目名后一键生成标准目录，同时写入 <code>.fenghu_project.json</code>（含唯一 ID、客户、分类与成员列表）。</li>
+          <li><strong>协作接手 NAS 项目</strong>：如果是同事创建的项目、你临时需要接手修改，可以在项目信息里把自己的缩写追加进 <code>members</code>（ProTimer 下次扫描会自动将该项目升格到你的活跃项目池）。</li>
+          <li><strong>无损更新</strong>：有新版时点软件内更新提示或回下载中心覆盖安装，本地设置与激活码不会丢失。</li>
+        </ul>
+      </section>
+
+      <section id="protimer">
+        <div class="sec-head">
+          <h2>ProTimer（无感计时与飞书同步）</h2>
+          <span class="badge badge-app">桌面工具 · Mac / Win</span>
+        </div>
+        <h3>1. FENGHU 项目桥接设置</h3>
+        <ul>
+          <li>打开 <strong>设置 → FENGHU 桥接</strong>，添加你的本地工作盘与 NAS 项目根目录（离线盘会自动跳过）。</li>
+          <li><strong>重要</strong>：NAS 共享根目录请<strong>勾选 <code>[共享/NAS]</code></strong>。勾选后，别人创建的项目会先放在静默索引里不刷屏；一旦你打开了对应工程、导出了一版，或被同事加入 <code>members</code>，项目会自动激活进入你的列表。</li>
+          <li>需要手动查看或拉入同事项目时，到 <strong>项目与规则</strong> 页右上角点击 <strong>「NAS 共享库」</strong> 搜索并一键加入。</li>
+        </ul>
+        <h3>2. 飞书同步一次性配置</h3>
+        <ol>
+          <li>打开 <strong>设置 → 飞书同步</strong>，点击 <strong>「导入团队配置」</strong>，选择管理员发给你的配置文件。</li>
+          <li>填写自己的成员缩写（如 <code>cl / zj / cx</code>，与 Toolbox 保持一致）。</li>
+          <li>点击 <strong>「拉取成员」</strong>，在列表中选中你自己的飞书账号（自动绑定正确的 <code>open_id</code>）。</li>
+          <li>点击 <strong>「测试飞书连接」</strong>，提示成功后点「确定」保存。</li>
+        </ol>
+        <h3>3. 日常高频操作</h3>
+        <ul>
+          <li><strong>收件箱与检索</strong>：未归类记录按软件聚合展示，可展开单条分配或勾选后批量批准；在<strong>概览</strong>页双击项目名可直接带着当前日期范围下钻到检索页核对。</li>
+          <li><strong>倒计时面板</strong>：点击主界面左下角倒计时区域即可管理常用节点与自定义倒计时，支持<strong>不重复 / 每周 / 每月 / 每年</strong>，点击条目右侧编辑图标可随时修改。</li>
+          <li><strong>一键推飞书</strong>：点击顶栏 <strong>「推飞书」</strong>，在 3 级父子树预览窗中核对项目 → 分支 → 交付版本与实测工时；支持 <code>×1.0</code> / <code>×1.5</code> / <code>0.5h 向上取整</code> 及自动隐藏跳过 <code>0.00h</code> 项。</li>
+        </ul>
+      </section>
+
+      <section id="ae">
+        <div class="sec-head">
+          <h2>AE 工程与输出命名助手</h2>
+          <span class="badge">After Effects · .jsxbin</span>
+        </div>
+        <h3>安装步骤</h3>
+        <div class="path-grid">
+          <div class="path-box">
+            <strong>macOS 路径</strong>
+            复制到 <code>/Applications/Adobe After Effects &lt;版本&gt;/Scripts/ScriptUI Panels/</code>，重启 AE 后在顶部「窗口」菜单中打开。
+          </div>
+          <div class="path-box">
+            <strong>Windows 路径</strong>
+            复制到 <code>C:\Program Files\Adobe\Adobe After Effects &lt;版本&gt;\Support Files\Scripts\ScriptUI Panels\</code>，重启 AE 后在「窗口」菜单中打开。
+          </div>
+        </div>
+        <div class="callout callout-warn">
+          <strong>必做开关：</strong>在 AE 中打开 <strong>编辑 → 首选项 → 脚本和表达式</strong>，务必勾选 <strong>「允许脚本写入文件和访问网络」</strong>（否则脚本无法读取机器码、创建输出目录或记录交付日志）。
+        </div>
+        <h3>日常使用要点</h3>
+        <ul>
+          <li>按面板开关选择分支与成员缩写，规范生成 <code>op / V</code> 输出文件名；同轮微调的内部小版本（如 <code>001 / 002</code>）在推飞书时会自动归并。</li>
+          <li>每次输出会自动把结构化记录追加到 <code>~/.fenghu/deliveries.jsonl</code>，无需手工补录交付版本。</li>
+          <li><code>v8.0.3+</code> 已修复 Windows NAS UNC 共享路径（<code>\\server\share\...</code>）自动创建输出目录的问题。</li>
+          <li>在面板设置内可点 <strong>「检查更新」</strong>，启动时仅读本地缓存不卡顿。</li>
+        </ul>
+      </section>
+
+      <section id="resolve">
+        <div class="sec-head">
+          <h2>达芬奇工程与交付助手</h2>
+          <span class="badge">DaVinci Resolve · .py</span>
+        </div>
+        <h3>安装步骤</h3>
+        <div class="path-grid">
+          <div class="path-box">
+            <strong>macOS 路径</strong>
+            放入 <code>~/Library/Application Support/Blackmagic Design/DaVinci Resolve/Fusion/Scripts/Edit/</code>（或 <code>Utility/</code>），在 Resolve 顶部 <strong>工作区 → 脚本</strong> 中启动。
+          </div>
+          <div class="path-box">
+            <strong>Windows 路径</strong>
+            放入 <code>%AppData%\Blackmagic Design\DaVinci Resolve\Support\Fusion\Scripts\Edit\</code>（或 <code>Utility\</code>），在 Resolve 顶部 <strong>工作区 → 脚本</strong> 中启动。
+          </div>
+        </div>
+        <h3>日常使用要点</h3>
+        <ul>
+          <li>使用助手进行规范命名后「添加到渲染队列」或「快速导出」，脚本会自动向 <code>~/.fenghu/deliveries.jsonl</code> 记账。</li>
+          <li>ProTimer 推飞书时会自动将 AE 与达芬奇的交付事件按项目、日期和版本汇总，与实测窗口工时自动匹配。</li>
+          <li>内置版本更新检测，发现新版时会提示打开下载中心获取最新 <code>.py</code> 文件覆盖即可。</li>
+        </ul>
+      </section>
+
+      <section id="faq">
+        <div class="sec-head">
+          <h2>高频排障 FAQ</h2>
+          <span class="badge">遇到报错先看这里</span>
+        </div>
+        <details class="faq" open>
+          <summary>Windows 上 ProTimer 提示「WinError 10013：以一种访问权限不允许的方式做了一个访问套接字的尝试」</summary>
+          <div class="faq-body">
+            绝大多数情况是<strong>火绒 / 360 / Windows Defender 防火墙</strong>拦截了未签名程序的出站联网。请打开安全软件拦截记录，将 <code>ProTimer.exe</code> 加入信任/放行白名单后重试；若仍失败，检查 Windows 系统代理开关是否开启或残留失效端口。
+          </div>
+        </details>
+        <details class="faq">
+          <summary>Windows 上 AE 脚本输出提示「无法创建输出目录，请检查磁盘权限」</summary>
+          <div class="faq-body">
+            请先在下载中心升级 AE 助手到 <strong><code>v8.0.3</code> 或更高版本</strong>（已修复 <code>\\server\share\...</code> UNC 共享路径建目录问题），同时确认 AE 首选项已勾选「允许脚本写入文件和访问网络」，且当前 Windows 账号对该 NAS 目录有写入权限。
+          </div>
+        </details>
+        <details class="faq">
+          <summary>AE 脚本在 Windows 上与 Toolbox / ProTimer 显示的机器码不一致怎么办？</summary>
+          <div class="faq-body">
+            通常是 AE 首选项未开启脚本访问权限，或安全软件拦截了脚本调用系统信息命令（<code>reg query</code> / <code>powershell</code>）。检查放行后重开 AE 即可；若仍不一致，直接把 AE 弹窗里的机器码发给管理员单独签发一枚激活码完成手动激活即可。
+          </div>
+        </details>
+        <details class="faq">
+          <summary>推飞书提示 403 / 91403 或 1254066 错误怎么处理？</summary>
+          <div class="faq-body">
+            <ul>
+              <li><strong>403 / 91403</strong>：联系管理员在目标飞书多维表格右上角「分享」里确认应用机器人已拥有「可编辑」权限，并确认你本人拥有表格编辑权限。</li>
+              <li><strong>1254066（人员字段转换失败）</strong>：说明当前填写的 <code>open_id</code> 不属于该飞书应用。进入 ProTimer「设置 → 飞书同步」，重新点击 <strong>「拉取成员」</strong> 选中自己的账号保存即可。</li>
+            </ul>
+          </div>
+        </details>
+        <details class="faq">
+          <summary>升级新版会丢掉激活码、历史计时或飞书配置吗？</summary>
+          <div class="faq-body">
+            不会。激活码、数据库、交付日志和配置均保存在系统用户目录中，升级只需下载新版覆盖安装（或用软件内自动更新按钮），重启即可继续使用。
+          </div>
+        </details>
+      </section>
+    </main>
+
+    <footer>
+      <div>FENGHU 团队内部工具文档 · 与下载中心同步维护</div>
+      <div><a href="./index.html" style="color: var(--accent); text-decoration: none; font-weight: 600;">返回下载中心</a></div>
+    </footer>
+  </div>
+</body>
+</html>

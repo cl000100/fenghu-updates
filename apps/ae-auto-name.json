@@ -2,17 +2,22 @@
   "id": "ae-auto-name",
   "name": "AE 工程与输出命名助手",
   "category": "script",
-  "version": "8.0.3",
-  "published_at": "2026-12-27",
-  "notes": "1. 修复 Windows NAS UNC 共享路径（\\\\server\\share\\...）下无法创建输出目录的问题\n2. 保留原有本地盘符与 macOS 路径逐层递归建目录逻辑\n3. 已编译为 .jsxbin 二进制加密分发",
+  "version": "8.0.4",
+  "published_at": "2026-12-28",
+  "notes": "1. 修复多条合成批量输出时交付日志被主面板单条状态覆盖成同一项的问题\n2. 补齐 PNG 标记点输出的交付日志记账\n3. 优化非严格规范合成名的 op/V 版本号提取与成员缩写默认兜底，写入失败时状态栏明确提示",
   "install_hint": "复制到 AE 的 Scripts/ScriptUI Panels/ 目录后重启 After Effects（需在首选项开启「允许脚本写入文件和访问网络」）",
-  "download_url": "https://github.com/cl000100/fenghu-updates/releases/download/ae-auto-name-v8.0.3/000-Fenghu_AutoAeName8.0.0.jsxbin",
+  "download_url": "https://github.com/cl000100/fenghu-updates/releases/download/ae-auto-name-v8.0.4/000-Fenghu_AutoAeName8.0.0.jsxbin",
   "download_url_mac": "",
   "download_url_win": "",
-  "sha256": "e8260f5e4c70593581f3b1e9c89be354a907e72b1914adb3734be912105c0401",
+  "sha256": "473b0c8b146ef88da381e2a96b5591a628bf9235a0208aef2610baeb94ab6c19",
   "sha256_mac": "",
   "sha256_win": "",
   "history": [
+    {
+      "version": "8.0.4",
+      "published_at": "2026-12-28",
+      "notes": "1. 修复多条合成批量输出时交付日志被主面板单条状态覆盖成同一项的问题\n2. 补齐 PNG 标记点输出的交付日志记账\n3. 优化非严格规范合成名的 op/V 版本号提取与成员缩写默认兜底，写入失败时状态栏明确提示"
+    },
     {
       "version": "8.0.3",
       "published_at": "2026-12-27",

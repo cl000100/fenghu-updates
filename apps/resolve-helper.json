@@ -2,17 +2,22 @@
   "id": "resolve-helper",
   "name": "达芬奇工程与输出路由助手",
   "category": "script",
-  "version": "1.8.10",
-  "published_at": "2026-12-26",
-  "notes": "1. 新增启动后台异步线程检查更新（零卡顿，主线程弹出 Fusion UIManager 提醒）\n2. 设置面板新增「检查更新」按钮与版本状态提示，支持一键打开下载页或忽略该版本",
+  "version": "1.8.11",
+  "published_at": "2026-12-29",
+  "notes": "1. 修复 Windows 下错误日志路径硬编码 /tmp 导致异常静默丢失的问题，交付日志写入失败时状态栏明确提示\n2. 补齐标记点静帧导出与原生 Deliver 队列任务的交付日志记账，并传入面板成员缩写\n3. 优化分层输出后缀及非严格命名时间线的 op/V 版本号提取，避免 V2/V3 退化为 V1",
   "install_hint": "复制到 DaVinci Resolve 的 Fusion/Scripts/Utility/ 目录，在菜单「工作区 → 脚本 → Utility」打开",
-  "download_url": "https://github.com/cl000100/fenghu-updates/releases/download/resolve-helper-v1.8.10/Fenghu_ResolveHelper.py",
+  "download_url": "https://github.com/cl000100/fenghu-updates/releases/download/resolve-helper-v1.8.11/Fenghu_ResolveHelper.py",
   "download_url_mac": "",
   "download_url_win": "",
-  "sha256": "dd1d1b5c2e5a747e90bdb61061b87ce4462da792c99f32221a8221d55725141c",
+  "sha256": "aefde4e7d3703e0da0aaa089bb715d9f40dd6c80b41152edc63e160cefed1ca7",
   "sha256_mac": "",
   "sha256_win": "",
   "history": [
+    {
+      "version": "1.8.11",
+      "published_at": "2026-12-29",
+      "notes": "1. 修复 Windows 下错误日志路径硬编码 /tmp 导致异常静默丢失的问题，交付日志写入失败时状态栏明确提示\n2. 补齐标记点静帧导出与原生 Deliver 队列任务的交付日志记账，并传入面板成员缩写\n3. 优化分层输出后缀及非严格命名时间线的 op/V 版本号提取，避免 V2/V3 退化为 V1"
+    },
     {
       "version": "1.8.10",
       "published_at": "2026-12-26",

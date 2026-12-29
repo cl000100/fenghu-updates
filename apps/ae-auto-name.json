@@ -2,17 +2,22 @@
   "id": "ae-auto-name",
   "name": "AE 工程与输出命名助手",
   "category": "script",
-  "version": "8.0.6",
+  "version": "8.0.7",
   "published_at": "2026-12-29",
-  "notes": "1. 修复 Windows 下因 PowerShell/WMI 不稳定导致的机器码漂移与重启后重复要求激活的问题，改用 64 位注册表 MachineGuid 秒级稳定生成\n2. 加强 UUID 严格十六进制校验，防止告警文字污染机器码\n3. 内置惰性旧版机器码兼容兜底：已有激活码与未升级的 Toolbox / ProTimer 均可继续无缝共用",
+  "notes": "1. 新增无弹窗 Headless AI 规范出片接口（$.global.FenghuAutoAeApi），提供 plan / planJson / render / renderJson 方法\n2. 统一复用 O1-O4 目录路由、模板校验、工程备份、Project_Log.txt 与 deliveries.jsonl 记账",
   "install_hint": "复制到 AE 的 Scripts/ScriptUI Panels/ 目录后重启 After Effects（需在首选项开启「允许脚本写入文件和访问网络」）",
-  "download_url": "https://github.com/cl000100/fenghu-updates/releases/download/ae-auto-name-v8.0.6/000-Fenghu_AutoAeName8.0.0.jsxbin",
+  "download_url": "https://github.com/cl000100/fenghu-updates/releases/download/ae-auto-name-v8.0.7/000-Fenghu_AutoAeName8.0.0.jsxbin",
   "download_url_mac": "",
   "download_url_win": "",
-  "sha256": "48015ff225b24a129addc1b293df42e9b49e75a356ff7005c1d032eff33a78f6",
+  "sha256": "1262eed2f56d85c44d3491779fea51ff068ed8c5c639f3326681db0b25e0fb9f",
   "sha256_mac": "",
   "sha256_win": "",
   "history": [
+    {
+      "version": "8.0.7",
+      "published_at": "2026-12-29",
+      "notes": "1. 新增无弹窗 Headless AI 规范出片接口（$.global.FenghuAutoAeApi），提供 plan / planJson / render / renderJson 方法\n2. 统一复用 O1-O4 目录路由、模板校验、工程备份、Project_Log.txt 与 deliveries.jsonl 记账"
+    },
     {
       "version": "8.0.6",
       "published_at": "2026-12-29",

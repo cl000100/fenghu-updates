@@ -8,10 +8,10 @@
   "install_hint": "",
   "download_url": "",
   "download_url_mac": "https://github.com/cl000100/fenghu-updates/releases/download/fenghu-toolbox-v18.23.0/fenghu-toolbox-v18.23.0-macOS.zip",
-  "download_url_win": "",
+  "download_url_win": "https://github.com/cl000100/fenghu-updates/releases/download/fenghu-toolbox-v18.23.0/FENGHU_Toolbox-v18.23.0-Windows.zip",
   "sha256": "",
   "sha256_mac": "6f5d61cdc9aabbf913fad6445213beacddf9df621a824022765a32e4f3bda914",
-  "sha256_win": "",
+  "sha256_win": "85b47148f969123cb430ead0093f2967379d6f87ff850acddf6448c0b08f1d9d",
   "history": [
     {
       "version": "18.23.0",

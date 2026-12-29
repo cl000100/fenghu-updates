@@ -2,17 +2,22 @@
   "id": "resolve-helper",
   "name": "达芬奇工程与输出路由助手",
   "category": "script",
-  "version": "1.8.12",
+  "version": "1.8.13",
   "published_at": "2026-12-29",
-  "notes": "1. 新增一键原地更新：更新弹窗可直接后台下载新版脚本、校验 SHA-256 与语法并自动留存 .bak 备份后原地替换\n2. 兼容 Windows/macOS 系统目录权限（权限不足自动唤起 UAC/管理员授权），并自动保护开发机软链与 Git 源码仓\n3. 替换完成后无需重启达芬奇，关闭窗口重新打开脚本即生效",
+  "notes": "1. 修复 Windows 下因 PowerShell/WMI 超时导致的机器码随机漂移与重启后重复要求激活的问题，改用 64 位注册表 MachineGuid 秒级稳定生成\n2. 加强 UUID 严格十六进制校验，防止告警文字污染机器码\n3. 内置惰性旧版机器码兼容兜底：已有激活码与未升级的 Toolbox / ProTimer 均可继续无缝共用",
   "install_hint": "复制到 DaVinci Resolve 的 Fusion/Scripts/Utility/ 目录，在菜单「工作区 → 脚本 → Utility」打开",
-  "download_url": "https://github.com/cl000100/fenghu-updates/releases/download/resolve-helper-v1.8.12/Fenghu_ResolveHelper.py",
+  "download_url": "https://github.com/cl000100/fenghu-updates/releases/download/resolve-helper-v1.8.13/Fenghu_ResolveHelper.py",
   "download_url_mac": "",
   "download_url_win": "",
-  "sha256": "cddee66bffaec359661c42b0d505b45355423578a6d2642ae6ba96ba639a64ab",
+  "sha256": "350df5c55d789c578dbac22e269e4f5f6e9df32d64928da313dbf7c11a18d7b6",
   "sha256_mac": "",
   "sha256_win": "",
   "history": [
+    {
+      "version": "1.8.13",
+      "published_at": "2026-12-29",
+      "notes": "1. 修复 Windows 下因 PowerShell/WMI 超时导致的机器码随机漂移与重启后重复要求激活的问题，改用 64 位注册表 MachineGuid 秒级稳定生成\n2. 加强 UUID 严格十六进制校验，防止告警文字污染机器码\n3. 内置惰性旧版机器码兼容兜底：已有激活码与未升级的 Toolbox / ProTimer 均可继续无缝共用"
+    },
     {
       "version": "1.8.12",
       "published_at": "2026-12-29",

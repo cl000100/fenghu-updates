@@ -2,17 +2,22 @@
   "id": "resolve-helper",
   "name": "达芬奇工程与输出路由助手",
   "category": "script",
-  "version": "1.8.13",
+  "version": "1.8.14",
   "published_at": "2026-12-29",
-  "notes": "1. 修复 Windows 下因 PowerShell/WMI 超时导致的机器码随机漂移与重启后重复要求激活的问题，改用 64 位注册表 MachineGuid 秒级稳定生成\n2. 加强 UUID 严格十六进制校验，防止告警文字污染机器码\n3. 内置惰性旧版机器码兼容兜底：已有激活码与未升级的 Toolbox / ProTimer 均可继续无缝共用",
+  "notes": "1. 新增无弹窗 Headless AI 规范出片接口（ai_resolve_context / ai_export），支持 dry_run 预览、render / queue / markers / layered 四模式\n2. 统一复用 O1-O4 目录路由、预设选择、DRP 备份、Project_Log.txt 与 deliveries.jsonl 记账",
   "install_hint": "复制到 DaVinci Resolve 的 Fusion/Scripts/Utility/ 目录，在菜单「工作区 → 脚本 → Utility」打开",
-  "download_url": "https://github.com/cl000100/fenghu-updates/releases/download/resolve-helper-v1.8.13/Fenghu_ResolveHelper.py",
+  "download_url": "https://github.com/cl000100/fenghu-updates/releases/download/resolve-helper-v1.8.14/Fenghu_ResolveHelper.py",
   "download_url_mac": "",
   "download_url_win": "",
-  "sha256": "350df5c55d789c578dbac22e269e4f5f6e9df32d64928da313dbf7c11a18d7b6",
+  "sha256": "62b54252773cd0b9cefaadc2162bcbf6d79ad3fdd83b1ba2bf60fa4a020a1230",
   "sha256_mac": "",
   "sha256_win": "",
   "history": [
+    {
+      "version": "1.8.14",
+      "published_at": "2026-12-29",
+      "notes": "1. 新增无弹窗 Headless AI 规范出片接口（ai_resolve_context / ai_export），支持 dry_run 预览、render / queue / markers / layered 四模式\n2. 统一复用 O1-O4 目录路由、预设选择、DRP 备份、Project_Log.txt 与 deliveries.jsonl 记账"
+    },
     {
       "version": "1.8.13",
       "published_at": "2026-12-29",

@@ -2,17 +2,22 @@
   "id": "resolve-helper",
   "name": "达芬奇工程与输出路由助手",
   "category": "script",
-  "version": "1.8.11",
+  "version": "1.8.12",
   "published_at": "2026-12-29",
-  "notes": "1. 修复 Windows 下错误日志路径硬编码 /tmp 导致异常静默丢失的问题，交付日志写入失败时状态栏明确提示\n2. 补齐标记点静帧导出与原生 Deliver 队列任务的交付日志记账，并传入面板成员缩写\n3. 优化分层输出后缀及非严格命名时间线的 op/V 版本号提取，避免 V2/V3 退化为 V1",
+  "notes": "1. 新增一键原地更新：更新弹窗可直接后台下载新版脚本、校验 SHA-256 与语法并自动留存 .bak 备份后原地替换\n2. 兼容 Windows/macOS 系统目录权限（权限不足自动唤起 UAC/管理员授权），并自动保护开发机软链与 Git 源码仓\n3. 替换完成后无需重启达芬奇，关闭窗口重新打开脚本即生效",
   "install_hint": "复制到 DaVinci Resolve 的 Fusion/Scripts/Utility/ 目录，在菜单「工作区 → 脚本 → Utility」打开",
-  "download_url": "https://github.com/cl000100/fenghu-updates/releases/download/resolve-helper-v1.8.11/Fenghu_ResolveHelper.py",
+  "download_url": "https://github.com/cl000100/fenghu-updates/releases/download/resolve-helper-v1.8.12/Fenghu_ResolveHelper.py",
   "download_url_mac": "",
   "download_url_win": "",
-  "sha256": "aefde4e7d3703e0da0aaa089bb715d9f40dd6c80b41152edc63e160cefed1ca7",
+  "sha256": "cddee66bffaec359661c42b0d505b45355423578a6d2642ae6ba96ba639a64ab",
   "sha256_mac": "",
   "sha256_win": "",
   "history": [
+    {
+      "version": "1.8.12",
+      "published_at": "2026-12-29",
+      "notes": "1. 新增一键原地更新：更新弹窗可直接后台下载新版脚本、校验 SHA-256 与语法并自动留存 .bak 备份后原地替换\n2. 兼容 Windows/macOS 系统目录权限（权限不足自动唤起 UAC/管理员授权），并自动保护开发机软链与 Git 源码仓\n3. 替换完成后无需重启达芬奇，关闭窗口重新打开脚本即生效"
+    },
     {
       "version": "1.8.11",
       "published_at": "2026-12-29",

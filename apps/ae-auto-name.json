@@ -2,17 +2,22 @@
   "id": "ae-auto-name",
   "name": "AE 工程与输出命名助手",
   "category": "script",
-  "version": "8.0.5",
+  "version": "8.0.6",
   "published_at": "2026-12-29",
-  "notes": "1. 新增一键原地更新：更新弹窗点击「立即原地更新」自动下载 .jsxbin、校验文件头与 SHA-256 并自动留存 .bak 备份\n2. 针对 Program Files / Applications 权限受限目录支持自动唤起 Windows UAC / macOS 管理员授权完成替换\n3. 自动保护 .jsx 源码文件、软链与 Git 源码仓，避免误覆盖开发文件",
+  "notes": "1. 修复 Windows 下因 PowerShell/WMI 不稳定导致的机器码漂移与重启后重复要求激活的问题，改用 64 位注册表 MachineGuid 秒级稳定生成\n2. 加强 UUID 严格十六进制校验，防止告警文字污染机器码\n3. 内置惰性旧版机器码兼容兜底：已有激活码与未升级的 Toolbox / ProTimer 均可继续无缝共用",
   "install_hint": "复制到 AE 的 Scripts/ScriptUI Panels/ 目录后重启 After Effects（需在首选项开启「允许脚本写入文件和访问网络」）",
-  "download_url": "https://github.com/cl000100/fenghu-updates/releases/download/ae-auto-name-v8.0.5/000-Fenghu_AutoAeName8.0.0.jsxbin",
+  "download_url": "https://github.com/cl000100/fenghu-updates/releases/download/ae-auto-name-v8.0.6/000-Fenghu_AutoAeName8.0.0.jsxbin",
   "download_url_mac": "",
   "download_url_win": "",
-  "sha256": "c64836f3a7151c92f00502d9fda29b13928d7e9033613d1d8f955d68ea027701",
+  "sha256": "48015ff225b24a129addc1b293df42e9b49e75a356ff7005c1d032eff33a78f6",
   "sha256_mac": "",
   "sha256_win": "",
   "history": [
+    {
+      "version": "8.0.6",
+      "published_at": "2026-12-29",
+      "notes": "1. 修复 Windows 下因 PowerShell/WMI 不稳定导致的机器码漂移与重启后重复要求激活的问题，改用 64 位注册表 MachineGuid 秒级稳定生成\n2. 加强 UUID 严格十六进制校验，防止告警文字污染机器码\n3. 内置惰性旧版机器码兼容兜底：已有激活码与未升级的 Toolbox / ProTimer 均可继续无缝共用"
+    },
     {
       "version": "8.0.5",
       "published_at": "2026-12-29",

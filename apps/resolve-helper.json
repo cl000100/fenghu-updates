@@ -2,17 +2,22 @@
   "id": "resolve-helper",
   "name": "达芬奇工程与输出路由助手",
   "category": "script",
-  "version": "1.8.14",
-  "published_at": "2026-12-29",
-  "notes": "1. 新增无弹窗 Headless AI 规范出片接口（ai_resolve_context / ai_export），支持 dry_run 预览、render / queue / markers / layered 四模式\n2. 统一复用 O1-O4 目录路由、预设选择、DRP 备份、Project_Log.txt 与 deliveries.jsonl 记账",
+  "version": "1.8.16",
+  "published_at": "2026-12-30",
+  "notes": "1. 新增输出阶段三段开关（正式 Review 记账 / 测试 WIP 不记账 / 直出 记账），与 AE 体验完全一致\n2. 测试 WIP 自动落 01_WIP、走 _wip_001 独立顺号且不写 deliveries.jsonl（不误伤 WIP21 工程名）\n3. 01_WIP/02_Review 不再进入分支列表或飞书伪分支\n4. 分支下拉框新增「+ 新建分支...」非阻断弹窗，后台自动顺号（01/02/03）输入框仅填名称",
   "install_hint": "复制到 DaVinci Resolve 的 Fusion/Scripts/Utility/ 目录，在菜单「工作区 → 脚本 → Utility」打开",
-  "download_url": "https://github.com/cl000100/fenghu-updates/releases/download/resolve-helper-v1.8.14/Fenghu_ResolveHelper.py",
+  "download_url": "https://github.com/cl000100/fenghu-updates/releases/download/resolve-helper-v1.8.16/Fenghu_ResolveHelper.py",
   "download_url_mac": "",
   "download_url_win": "",
-  "sha256": "62b54252773cd0b9cefaadc2162bcbf6d79ad3fdd83b1ba2bf60fa4a020a1230",
+  "sha256": "99e749e4647660b9eec6da7b265c035e459cdfe3f7ec43d31c3f3dd829b1476c",
   "sha256_mac": "",
   "sha256_win": "",
   "history": [
+    {
+      "version": "1.8.16",
+      "published_at": "2026-12-30",
+      "notes": "1. 新增输出阶段三段开关（正式 Review 记账 / 测试 WIP 不记账 / 直出 记账），与 AE 体验完全一致\n2. 测试 WIP 自动落 01_WIP、走 _wip_001 独立顺号且不写 deliveries.jsonl（不误伤 WIP21 工程名）\n3. 01_WIP/02_Review 不再进入分支列表或飞书伪分支\n4. 分支下拉框新增「+ 新建分支...」非阻断弹窗，后台自动顺号（01/02/03）输入框仅填名称"
+    },
     {
       "version": "1.8.14",
       "published_at": "2026-12-29",

@@ -2,17 +2,22 @@
   "id": "ae-auto-name",
   "name": "AE 工程与输出命名助手",
   "category": "script",
-  "version": "8.0.7",
-  "published_at": "2026-12-29",
-  "notes": "1. 新增无弹窗 Headless AI 规范出片接口（$.global.FenghuAutoAeApi），提供 plan / planJson / render / renderJson 方法\n2. 统一复用 O1-O4 目录路由、模板校验、工程备份、Project_Log.txt 与 deliveries.jsonl 记账",
+  "version": "8.0.9",
+  "published_at": "2026-12-30",
+  "notes": "1. 新增输出阶段切换（正式 Review 记账 / 测试 WIP 不记账 / 直出 记账），防误切 01_WIP 与跨目录跳号\n2. 01_WIP 输出自动走 _wip_001 独立顺号并拦截记账，01_WIP/02_Review 不再污染业务分支\n3. 分支下拉框新增「+ 新建分支...」独立浮动窗，后台自动顺号（01/02/03）输入框仅填名称\n4. 修复 macOS 写入 deliveries.jsonl 与 Project_Log.txt 使用 CR 粘行的问题（统一 Unix LF）",
   "install_hint": "复制到 AE 的 Scripts/ScriptUI Panels/ 目录后重启 After Effects（需在首选项开启「允许脚本写入文件和访问网络」）",
-  "download_url": "https://github.com/cl000100/fenghu-updates/releases/download/ae-auto-name-v8.0.7/000-Fenghu_AutoAeName8.0.0.jsxbin",
+  "download_url": "https://github.com/cl000100/fenghu-updates/releases/download/ae-auto-name-v8.0.9/000-Fenghu_AutoAeName8.0.0.jsxbin",
   "download_url_mac": "",
   "download_url_win": "",
-  "sha256": "1262eed2f56d85c44d3491779fea51ff068ed8c5c639f3326681db0b25e0fb9f",
+  "sha256": "018bc10b63cd236c4cf90084c8439de06f5bad3c405021934064ea912b4aa1d1",
   "sha256_mac": "",
   "sha256_win": "",
   "history": [
+    {
+      "version": "8.0.9",
+      "published_at": "2026-12-30",
+      "notes": "1. 新增输出阶段切换（正式 Review 记账 / 测试 WIP 不记账 / 直出 记账），防误切 01_WIP 与跨目录跳号\n2. 01_WIP 输出自动走 _wip_001 独立顺号并拦截记账，01_WIP/02_Review 不再污染业务分支\n3. 分支下拉框新增「+ 新建分支...」独立浮动窗，后台自动顺号（01/02/03）输入框仅填名称\n4. 修复 macOS 写入 deliveries.jsonl 与 Project_Log.txt 使用 CR 粘行的问题（统一 Unix LF）"
+    },
     {
       "version": "8.0.7",
       "published_at": "2026-12-29",

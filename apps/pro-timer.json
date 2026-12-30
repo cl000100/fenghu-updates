@@ -6,11 +6,11 @@
   "published_at": "2026-12-30",
   "notes": "1. 消费端兜底拦截 01_WIP 测试记录并清洗 02_Review 伪分支（保留 WIP21 等客户原工程名）\n2. 同分支含多资产时，推送列表与飞书叶子名自动带上资产名区分（如 资产名 · V2）\n3. 支持同日同项目同分支右键「合并为 1 条推送」（支持改名、推送前撤销合并，推送后自动忽略源碎片）\n4. 修复右键「忽略/取消忽略」或合并重建树时清空其他条目已选制作类型标签与手改摘要的问题",
   "install_hint": "",
-  "download_url": "https://github.com/cl000100/fenghu-updates/releases/download/pro-timer-v3.1.35/pro-timer-v3.1.35-bundle.zip",
-  "download_url_mac": "",
+  "download_url": "",
+  "download_url_mac": "https://github.com/cl000100/fenghu-updates/releases/download/pro-timer-v3.1.35/pro-timer-v3.1.35-bundle.zip",
   "download_url_win": "https://github.com/cl000100/fenghu-updates/releases/download/pro-timer-v3.1.35/ProTimer-v3.1.35-Windows.zip",
-  "sha256": "87b4284c08d5d53486fde59f19b84138761736a6a560c9beb81bbc824bd9a17b",
-  "sha256_mac": "",
+  "sha256": "",
+  "sha256_mac": "87b4284c08d5d53486fde59f19b84138761736a6a560c9beb81bbc824bd9a17b",
   "sha256_win": "23a914b80d3606ced5f1f7324737aacbd268b9e27aa7466ea7b7f648394f97a4",
   "history": [
     {

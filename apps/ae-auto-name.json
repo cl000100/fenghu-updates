@@ -2,17 +2,22 @@
   "id": "ae-auto-name",
   "name": "AE 工程与输出命名助手",
   "category": "script",
-  "version": "8.0.9",
-  "published_at": "2026-12-30",
-  "notes": "1. 新增输出阶段切换（正式 Review 记账 / 测试 WIP 不记账 / 直出 记账），防误切 01_WIP 与跨目录跳号\n2. 01_WIP 输出自动走 _wip_001 独立顺号并拦截记账，01_WIP/02_Review 不再污染业务分支\n3. 分支下拉框新增「+ 新建分支...」独立浮动窗，后台自动顺号（01/02/03）输入框仅填名称\n4. 修复 macOS 写入 deliveries.jsonl 与 Project_Log.txt 使用 CR 粘行的问题（统一 Unix LF）",
+  "version": "8.0.10",
+  "published_at": "2027-01-02",
+  "notes": "1. 合成命名统一不加日期前缀（单选与批量一致保持清爽 名称_(op)_V1_001）\n2. 批量输出不再强切「保留原名」，默认全称与客户简写模式均自动补齐日期与成员信息",
   "install_hint": "复制到 AE 的 Scripts/ScriptUI Panels/ 目录后重启 After Effects（需在首选项开启「允许脚本写入文件和访问网络」）",
-  "download_url": "https://github.com/cl000100/fenghu-updates/releases/download/ae-auto-name-v8.0.9/000-Fenghu_AutoAeName8.0.0.jsxbin",
+  "download_url": "https://github.com/cl000100/fenghu-updates/releases/download/ae-auto-name-v8.0.10/000-Fenghu_AutoAeName8.0.0.jsxbin",
   "download_url_mac": "",
   "download_url_win": "",
-  "sha256": "018bc10b63cd236c4cf90084c8439de06f5bad3c405021934064ea912b4aa1d1",
+  "sha256": "572effbe5e917ea6daffebe7f270e0bdce9b800cbf66d0ec3bebe764f586ad25",
   "sha256_mac": "",
   "sha256_win": "",
   "history": [
+    {
+      "version": "8.0.10",
+      "published_at": "2027-01-02",
+      "notes": "1. 合成命名统一不加日期前缀（单选与批量一致保持清爽 名称_(op)_V1_001）\n2. 批量输出不再强切「保留原名」，默认全称与客户简写模式均自动补齐日期与成员信息"
+    },
     {
       "version": "8.0.9",
       "published_at": "2026-12-30",
